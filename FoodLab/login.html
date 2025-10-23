@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login | FoodLab</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/Responsive-style.css" rel="stylesheet">
+  <style>
+    body {
+      background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80') no-repeat center center fixed;
+      background-size: cover;
+      backdrop-filter: blur(5px);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0;
+    }
+
+    .card {
+      width: 400px;
+      background: rgba(255, 255, 255, 0.95);
+      border: none;
+      border-radius: 20px;
+      box-shadow: 0px 0px 30px rgba(0,0,0,0.2);
+      padding: 30px;
+    }
+
+    .logo {
+      text-align: center;
+      font-size: 32px;
+      font-weight: bold;
+      color: #ff4d4d;
+      margin-bottom: 20px;
+    }
+
+    .form-control {
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .btn-primary {
+      border-radius: 10px;
+      background-color: #ff4d4d;
+      border: none;
+    }
+
+    .btn-primary:hover {
+      background-color: #ff1a1a;
+    }
+
+    .form-check-label {
+      margin-left: 5px;
+      font-size: 14px;
+    }
+
+    .remember-me {
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+    }
+
+    .text-center a {
+      color: #ff4d4d;
+      text-decoration: none;
+    }
+
+    .text-center a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <div class="form-side">
+      <div class="logo">🍔 FoodLab</div>
+      <h3 class="text-center mb-4">Login</h3>
+      <form id="loginForm">
+        <input type="text" class="form-control" id="mobile" placeholder="Mobile Number" required>
+        <input type="text" class="form-control" id="name" placeholder="Name" required>
+        <input type="email" class="form-control" id="email" placeholder="Email Address" required>
+        <input type="password" class="form-control" id="password" placeholder="Password" required>
+        
+        <div class="remember-me">
+          <input type="checkbox" class="form-check-input" id="rememberMe">
+          <label class="form-check-label" for="rememberMe">Remember Me</label>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100 mb-3">Login</button>
+      </form>
+      <div class="text-center">
+        Don't have an account? <a href="signup.html">Sign Up</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function(event){
+      event.preventDefault(); // Prevent form from submitting normally
+
+      // Get user input values
+      const mobile = document.getElementById("mobile").value;
+      const email = document.getElementById("email").value;
+      const password = document.getElementById("password").value;
+
+      // Ask user if they want to save the password
+      const savePassword = confirm("Do you want to save your password?");
+
+      if (savePassword) {
+        // Save password to localStorage if the user confirms
+        localStorage.setItem("userMobile", mobile);
+        localStorage.setItem("userEmail", email);
+        localStorage.setItem("userPassword", password);
+        alert("Password saved successfully!");
+      }
+
+     
+      window.location.href = "afterlog.html"; 
+    });
+  </script>
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      
+      const name = document.getElementById("name").value;
+  
+      // Save name to localStorage
+      localStorage.setItem("loggedInUser", name);
+  
+      // Redirect to dashboard
+      window.location.href = "afterlog.html";
+    });
+  </script>
+  
+
+</body>
+</html>

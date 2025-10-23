@@ -1,0 +1,111 @@
+
+/* checkout.css */
+  /* Background Image */
+  .bg-image {
+    background-image: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80'); /* You can replace with your own food background */
+    filter: blur(5px);
+    -webkit-filter: blur(6px);
+    height: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    width: 100%;
+    z-index: -1;
+  }
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Body Styling */
+  body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f9f9f9;
+    padding: 20px;
+  }
+  
+  /* Container */
+  .container {
+    max-width: 600px;
+    margin: auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Page Heading */
+  h2 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  /* Section Headings */
+  h4 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #444;
+  }
+  
+  /* Order Summary */
+  .order-summary p {
+    margin: 8px 0;
+    font-size: 1rem;
+    color: #555;
+  }
+  
+  /* Payment Methods */
+  .payment-method form {
+    margin-top: 15px;
+  }
+  
+  .payment-method input[type="radio"] {
+    margin-right: 10px;
+    transform: scale(1.2);
+  }
+  
+  .payment-method label {
+    font-size: 1rem;
+    color: #555;
+  }
+  
+  /* Main Button */
+  .main-btn {
+    display: inline-block;
+    background-color: #ff7f50;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+  }
+  
+  .main-btn:hover {
+    background-color: #ff5722;
+  }
+  
+  /* Margin Top Utilities */
+  .mt-3 {
+    margin-top: 1rem;
+  }
+  
+  .mt-4 {
+    margin-top: 1.5rem;
+  }
+  
+  .mt-5 {
+    margin-top: 3rem;
+  }
+  
+  /* Text Center */
+  .text-center {
+    text-align: center;
+  }
+  

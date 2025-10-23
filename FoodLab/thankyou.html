@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Thank You! | Customer </title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/Responsive-style.css" type="text/css">
+    <style>
+      /* Reset Body Styles */
+      body, html {
+        height: 100%;
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f5f5f5;
+      }
+
+      /* Center the Thank You Container */
+      .thank-you-container {
+        width: 80%;
+        max-width: 600px;
+        background-color: #fff;
+        border-radius: 10px;
+        padding: 30px;
+        text-align: center;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        margin: 100px auto;
+      }
+
+      h1 {
+        color: #4CAF50;
+      }
+
+      p {
+        font-size: 18px;
+        color: #333;
+      }
+
+      /* Style for the buttons */
+      .btn-primary,
+      .btn-secondary {
+        padding: 12px 20px;
+        font-size: 16px;
+        border-radius: 5px;
+        text-decoration: none;
+        color: white;
+        margin: 10px 5px;
+      }
+
+      .btn-primary {
+        background-color: #007bff;
+      }
+
+      .btn-secondary {
+        background-color: #6c757d;
+      }
+
+      .btn-primary:hover,
+      .btn-secondary:hover {
+        opacity: 0.8;
+      }
+
+      /* Feedback Button */
+      .feedback-btn {
+        background-color: #ff5722;
+        color: white;
+        padding: 12px 30px;
+        font-size: 16px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 20px;
+      }
+
+      .feedback-btn:hover {
+        background-color: #e64a19;
+      }
+
+      /* Recommended Food Section */
+      .recommendation-section {
+        margin-top: 30px;
+        padding: 20px;
+        background-color: #f8f9fa;
+        border-radius: 10px;
+      }
+
+      .recommendation-title {
+        font-size: 24px;
+        font-weight: bold;
+        margin-bottom: 20px;
+      }
+
+      .recommended-foods {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+
+      .food-card {
+        text-align: center;
+        width: 200px;
+        background-color: #fff;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        padding: 10px;
+        transition: transform 0.3s ease;
+      }
+
+      .food-card img {
+        width: 100%;
+        height: 150px;
+        border-radius: 8px;
+      }
+
+      .food-card h5 {
+        margin-top: 10px;
+        font-size: 18px;
+        font-weight: bold;
+      }
+
+      .rating {
+        color: #f39c12;
+        margin-top: 5px;
+      }
+
+      .food-card:hover {
+        transform: scale(1.05);
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- Thank You Container -->
+    <div class="thank-you-container">
+      <h1>Thank You! 🎉</h1>
+      <p>Your order has been placed successfully.</p>
+
+      <!-- Buttons -->
+      <a href="afterlog.html" class="btn-primary">Back to Home</a>
+      <a href="afterlog.html#explore-food" class="btn-secondary">Order More</a>
+
+      <!-- Feedback Button -->
+      <button class="feedback-btn" onclick="window.location.href='feedback.html';">Give Feedback</button>
+
+      <!-- Recommended Food Section -->
+      <div class="recommendation-section">
+        <h2 class="recommendation-title">Recommended for You</h2>
+        <div class="recommended-foods">
+          <!-- Recommended Food 1 -->
+          <div class="food-card">
+            <img src="image/food-3.png" alt="Food 1">
+            <h5>Pizza Margherita</h5>
+            <div class="rating">★★★★☆ (4.5)</div>
+          </div>
+
+          <!-- Recommended Food 2 -->
+          <div class="food-card">
+            <img src="image/food-4.png" alt="Food 2">
+            <h5>Spaghetti Bolognese</h5>
+            <div class="rating">★★★★★ (5.0)</div>
+          </div>
+
+          <!-- Recommended Food 3 -->
+          <div class="food-card">
+            <img src="image/food-5.png" alt="Food 3">
+            <h5>Caesar Salad</h5>
+            <div class="rating">★★★☆☆ (3.8)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </body>
+</html>
